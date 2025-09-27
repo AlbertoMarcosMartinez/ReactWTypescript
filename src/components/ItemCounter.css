@@ -1,0 +1,76 @@
+/* General container styling */
+section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin: 10px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Product name styling */
+.item-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-right: 10px;
+  transition: color 0.3s ease;
+}
+
+/* Button styling */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+button:active {
+  background-color: #003f7f;
+}
+
+/* Counter styling */
+span.item-name:nth-of-type(2) {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+  margin: 0 10px;
+}
+
+.item-row {
+        margin: 10px;
+        font-size: 20px;     
+        display: flex;
+        
+    }
+
+    .item-name {        
+        text-align: left;
+        font-weight: bold;
+        width: 150px;
+    }
+
+    button {
+        margin: 0 5px;
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: #f0f0f0;
+        border: 1px solid black;
+        transition: background-color 0.3s;        
+    }
